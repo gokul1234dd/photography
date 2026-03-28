@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capture Life - Photography Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            Capture<br><span style="margin-left: 20px;">Life</span>
+        </div>
+        <nav class="nav">
+            <a href="#">Home</a>
+            <a href="#">Gallery</a>
+            <a href="#">Pricing</a>
+            <a href="#">Awards</a>
+        </nav>
+        <a href="#" class="btn btn-primary">Reserve Now</a>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>
+                Capturing your wedding's magic,<br>
+                one moment at a <span class="highlight">time
+                    <svg viewBox="0 0 200 20" class="underline-svg" preserveAspectRatio="none">
+                        <path d="M0,15 Q80,0 200,10" fill="none" stroke="#4a3831" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M10,18 Q90,5 190,13" fill="none" stroke="#4a3831" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+                    </svg>
+                </span>
+            </h1>
+            <p>Capturing the love, joy, and magic of your wedding day, preserving<br> timeless memories to cherish forever</p>
+        </div>
+
+        <div class="scroller-container">
+            <div class="scroller" id="scroller">
+                <!-- Track 1 -->
+                <div class="scroller-track">
+                    <div class="slide slide-1"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80" alt="Wedding Couple"></div>
+                    <div class="slide slide-2"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Bride Portrait"></div>
+                    <div class="slide slide-3"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=600&q=80" alt="Mehndi Hands"></div>
+                    <div class="slide slide-4"><img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=600&q=80" alt="Golden Things"></div>
+                    <div class="slide slide-5"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Wedding Vows"></div>
+                    <div class="slide slide-6"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Decorations"></div>
+                    <div class="slide slide-7"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="Couple Sunset"></div>
+                </div>
+                <!-- Duplicate Track 2 for infinite loop -->
+                <div class="scroller-track" aria-hidden="true">
+                    <div class="slide slide-1"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80" alt="Wedding Couple"></div>
+                    <div class="slide slide-2"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Bride Portrait"></div>
+                    <div class="slide slide-3"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=600&q=80" alt="Mehndi Hands"></div>
+                    <div class="slide slide-4"><img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=600&q=80" alt="Golden Things"></div>
+                    <div class="slide slide-5"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Wedding Vows"></div>
+                    <div class="slide slide-6"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Decorations"></div>
+                    <div class="slide slide-7"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="Couple Sunset"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <a href="#contact" class="btn btn-offer">Call Now</a>
+        </div>
+    </main>
+
+    <!-- Section 2: About Intro -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <span class="greeting">Hello! I'm</span>
+                <h2>Ajay <svg class="star-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" fill="#d0c8b6"/></svg></h2>
+                <h3>Photographer & Visual Storyteller</h3>
+                <p>From grand Indian weddings to intimate moments, I capture emotions that last forever. My work blends culture, light, and storytelling to create photographs that feel alive.</p>
+                <div class="contact-info">
+                    <i class="fa-regular fa-envelope"></i>
+                    <a href="mailto:ajayphotos@gmail.com">ajayphotos@gmail.com</a>
+                </div>
+            </div>
+            <div class="about-image-wrapper">
+                <div class="about-image">
+                    <!-- Diagonal decorative lines -->
+                    <div class="deco-lines"></div>
+                    <img src="https://images.unsplash.com/photo-1552168324-d612d77725e3?auto=format&fit=crop&w=800&q=80" alt="Luke Stackpoole Photographer">
+                </div>
+                <div class="vertical-text">
+                    <span class="line-text">Industry leader</span>
+                    <span class="line-divider"></span>
+                    <span class="line-text">Since 2021</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Portfolio Carousel -->
+    <section class="portfolio" id="portfolio">
+        <div class="portfolio-header">
+            <div class="portfolio-title">
+                <h2>Our Cinematic<br>Portfolio</h2>
+            </div>
+            <div class="portfolio-filters-wrap">
+                <p>Each photograph in this collection has been carefully curated to tell a vibrant story, evoke deep emotions, and freeze the beauty of fleeting moments in absolute perfection.</p>
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="weddings">Weddings</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="portraits">Portraits</button>
+                    <button class="filter-btn" data-filter="fashion">Fashion</button>
+                    <button class="filter-btn" data-filter="candid">Candid</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Horizontal Scrollable Area -->
+        <div class="portfolio-scroller">
+            <!-- Card 1 -->
+            <div class="portfolio-card" data-category="weddings">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Wedding">
+                </div>
+                <div class="card-info">
+                    <span class="card-cat">WEDDINGS | CINEMATIC</span>
+                    <h4>Eternal Vows</h4>
+                    <a href="#" class="btn-explore">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="portfolio-card" data-category="events">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="Events">
+                </div>
+                <div class="card-info">
+                    <span class="card-cat">EVENTS | CINEMATIC</span>
+                    <h4>Live Concerts</h4>
+                    <a href="#" class="btn-explore">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="portfolio-card" data-category="portraits">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Portraits">
+                </div>
+                <div class="card-info">
+                    <span class="card-cat">PORTRAITS | CINEMATIC</span>
+                    <h4>Moody Shadows</h4>
+                    <a href="#" class="btn-explore">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="portfolio-card" data-category="fashion">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80" alt="Fashion">
+                </div>
+                <div class="card-info">
+                    <span class="card-cat">FASHION | CINEMATIC</span>
+                    <h4>High Elegance</h4>
+                    <a href="#" class="btn-explore">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="portfolio-card" data-category="candid">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=600&q=80" alt="Candid">
+                </div>
+                <div class="card-info">
+                    <span class="card-cat">CANDID | CINEMATIC</span>
+                    <h4>Joyful Moments</h4>
+                    <a href="#" class="btn-explore">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="portfolio-card" data-category="weddings">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=600&q=80" alt="Details">
+                </div>
+                <div class="card-info">
+                    <span class="card-cat">WEDDINGS | CINEMATIC</span>
+                    <h4>Golden Rings</h4>
+                    <a href="#" class="btn-explore">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Google Reviews -->
+    <section class="reviews" id="reviews">
+        <h2 class="reviews-title">What our customers say</h2>
+        
+        <div class="reviews-top">
+            <div class="reviews-rating">
+                <div class="google-logo">
+                    <span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span> Reviews
+                </div>
+                <div class="rating-score">
+                    <strong>4.6</strong>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span class="review-count">(4,349)</span>
+                </div>
+            </div>
+            <a href="#" class="btn btn-google">Review us on Google</a>
+        </div>
+
+        <div class="reviews-container">
+            <div class="reviews-scroller">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar" style="background-color: #007bc1;">
+                            C
+                            <div class="small-g"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"></div>
+                        </div>
+                        <div class="reviewer-details">
+                            <h4>Clovie Taylor <i class="fa-solid fa-circle-check verified-icon"></i></h4>
+                            <span>2 days ago</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>Amazing team! So accommodating to our toddler and making sure we got the most out of our sessions. Some... <a href="#" class="read-more">Read more</a></p>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar" style="background-color: #009688;">
+                            S
+                            <div class="small-g"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"></div>
+                        </div>
+                        <div class="reviewer-details">
+                            <h4>Sam Vennall <i class="fa-solid fa-circle-check verified-icon"></i></h4>
+                            <span>3 days ago</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>Fantastic service, made us feel very much at home. Can't wait to get the photos back ❤️❤️ <br><br> <a href="#" class="read-more">Read more</a></p>
+                </div>
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar" style="background-color: #9c27b0;">
+                            C
+                            <div class="small-g"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"></div>
+                        </div>
+                        <div class="reviewer-details">
+                            <h4>Christina Cook <i class="fa-solid fa-circle-check verified-icon"></i></h4>
+                            <span>4 days ago</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>Had an amazing experience with venture studios! Izzy was an amazing photographer and put myself and... <a href="#" class="read-more">Read more</a></p>
+                </div>
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar" style="background-color: #607d8b;">
+                            E
+                            <div class="small-g"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"></div>
+                        </div>
+                        <div class="reviewer-details">
+                            <h4>Esther Andrews <i class="fa-solid fa-circle-check verified-icon"></i></h4>
+                            <span>5 days ago</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>We had such a wonderful experience here. Eleanor was excellent. She made us feel so welcome, comfortable... <a href="#" class="read-more">Read more</a></p>
+                </div>
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar" style="background-color: #e91e63;">
+                            T
+                            <div class="small-g"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"></div>
+                        </div>
+                        <div class="reviewer-details">
+                            <h4>Tricia Edmonds <i class="fa-solid fa-circle-check verified-icon"></i></h4>
+                            <span>5 days ago</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>We had some wonderful photos with Kelly. She was great with Bailey really patient. The photos turned out amazing... <a href="#" class="read-more">Read more</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Our Services -->
+    <section class="services" id="services">
+        <h2 class="services-main-title">Our Services</h2>
+        <div class="services-container">
+            <div class="service-box">
+                <div class="service-icon"><i class="fa-solid fa-camera"></i></div>
+                <h3>Candid/Artistic Photography</h3>
+                <p>Candid photography is not just about capturing moments — at Capture Life, it's about celebrating authenticity. We believe in capturing natural smiles, unposed emotions, and genuine interactions. Our team is trained to blend into your celebrations, approach each moment with creativity, and work tirelessly to help you relive those precious memories for years to come.</p>
+            </div>
+            <div class="service-box">
+                <div class="service-icon"><i class="fa-solid fa-camera-retro"></i></div> 
+                <h3>Traditional Photography</h3>
+                <p>Traditional wedding photography is all about timeless, formal portraits. At Capture Life, we make sure each posed moment is captured beautifully. You'll see classic, vibrant color photos where couples, families, and friends are looking toward the camera — all smiling and saying "Cheese!" These photos highlight rituals, group moments, and cultural significance, preserving them in an elegant, well-composed way.</p>
+            </div>
+            <div class="service-box">
+                <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+                <h3>Wedding Film</h3>
+                <p>A wedding, we believe, is like a movie — a coming together of beautiful moments into one big happy story that becomes timeless. At Capture Life, we specialize in crafting cinematic wedding films that showcase emotions, traditions, and love stories with elegance. After all, isn't it important to capture this fairy-tale and preserve it forever!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards" id="awards">
+        <div class="awards-container">
+            <h2 class="awards-title">Recognitions & Awards</h2>
+            <div class="awards-grid">
+                <div class="award-item">
+                    <div class="award-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>Best Cinematic Film 2024</h3>
+                    <p>Wedding Focus Magazine</p>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fa-solid fa-trophy"></i></div>
+                    <h3>Top 5 Photographers</h3>
+                    <p>Indian Wedding Awards</p>
+                </div>
+                <div class="award-item">
+                    <div class="award-icon"><i class="fa-solid fa-medal"></i></div>
+                    <h3>Excellence in Candid</h3>
+                    <p>Global Photo League</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-header">
+            <h2>Investment Options</h2>
+            <p>Transparent pricing for your special moments. Choose a package that best fits your needs.</p>
+        </div>
+        <div class="pricing-container">
+            <!-- Tier 1 -->
+            <div class="pricing-card">
+                <h3>Essential</h3>
+                <div class="price">₹45,000<span>/day</span></div>
+                <p class="pricing-desc">Perfect for intimate weddings and small family gatherings.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> 1 Candid Photographer</li>
+                    <li><i class="fa-solid fa-check"></i> 1 Traditional Photographer</li>
+                    <li><i class="fa-solid fa-check"></i> 8 Hours Coverage</li>
+                    <li><i class="fa-solid fa-check"></i> 300+ Edited Photos</li>
+                    <li class="disabled"><i class="fa-solid fa-xmark"></i> Cinematic Video</li>
+                    <li class="disabled"><i class="fa-solid fa-xmark"></i> Drone Coverage</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width:100%; text-align:center;">Book Now</a>
+            </div>
+            
+            <!-- Tier 2 (Most Popular) -->
+            <div class="pricing-card popular">
+                <div class="popular-badge">Most Popular</div>
+                <h3>Premium</h3>
+                <div class="price">₹85,000<span>/day</span></div>
+                <p class="pricing-desc">Our most requested package for complete, beautiful wedding coverage.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> 2 Candid Photographers</li>
+                    <li><i class="fa-solid fa-check"></i> 1 Traditional Photographer</li>
+                    <li><i class="fa-solid fa-check"></i> 1 Cinematographer</li>
+                    <li><i class="fa-solid fa-check"></i> 12 Hours Coverage</li>
+                    <li><i class="fa-solid fa-check"></i> 600+ Edited Photos</li>
+                    <li><i class="fa-solid fa-check"></i> 3-5 Min Cinematic Teaser</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="width:100%; text-align:center; background:#e5ccae; color:#1a1a1a; border:none;">Book Now</a>
+            </div>
+            
+            <!-- Tier 3 -->
+            <div class="pricing-card">
+                <h3>Cinematic Luxury</h3>
+                <div class="price">₹1,50,000<span>/day</span></div>
+                <p class="pricing-desc">The ultimate cinematic experience featuring a full crew and drone coverage.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> 2 Candid Photographers</li>
+                    <li><i class="fa-solid fa-check"></i> 2 Traditional Photographers</li>
+                    <li><i class="fa-solid fa-check"></i> 2 Cinematographers</li>
+                    <li><i class="fa-solid fa-check"></i> Full Day Coverage</li>
+                    <li><i class="fa-solid fa-check"></i> Drone & Crane Coverage</li>
+                    <li><i class="fa-solid fa-check"></i> 15-20 Min Cinematic Film</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width:100%; text-align:center;">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Contact Us -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-left">
+                <h2>Let's Create Magic Together</h2>
+                <p>Ready to capture your special moments? We'd love to hear from you. Fill out the form below and our team will get back to you within 24 hours.</p>
+                <ul class="contact-details">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Photography Lane, Creative City</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@capturelife.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+                </ul>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Interested Service</label>
+                        <select id="service" required>
+                            <option value="">Select a service...</option>
+                            <option value="wedding">Wedding Photography</option>
+                            <option value="event">Event Coverage</option>
+                            <option value="portrait">Portrait Session</option>
+                            <option value="fashion">Fashion & Editorial</option>
+                            <option value="candid">Candid Photography</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell us about your event..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Capture Life Photography. All rights reserved.<br><span style="font-size:0.85rem; color:#888; display:inline-block; margin-top:5px;">Designed by 6am Marketing Agency</span></p>
+    </footer>
+
+    <!-- JavaScript for Filtering and Horizontal Scroll -->
+    <script>
+        // Filtering Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.portfolio-card');
+        const scroller = document.querySelector('.portfolio-scroller');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.dataset.filter;
+                
+                cards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+                
+                // Reset scroll when filtering
+                scroller.scrollLeft = 0;
+            });
+        });
+
+        // Horizontal Drag Scroll & Auto Scroll Logic
+        let isDown = false;
+        let startX;
+        let scrollLeftPos;
+        let autoScrollReq;
+        let isHovered = false;
+
+        const startAutoScroll = () => {
+            if (!isHovered && !isDown) {
+                // Determine step size for smoothness
+                scroller.scrollLeft += 1;
+                // Seamlessly jump to start if near the end
+                if(scroller.scrollLeft >= scroller.scrollWidth - scroller.clientWidth - 1) {
+                    scroller.scrollLeft = 0;
+                }
+            }
+            autoScrollReq = requestAnimationFrame(startAutoScroll);
+        };
+
+        const stopAutoScroll = () => {
+            cancelAnimationFrame(autoScrollReq);
+        };
+
+        autoScrollReq = requestAnimationFrame(startAutoScroll); // Start scrolling on load
+
+        // Stop auto scroll when hovering or grabbing
+        scroller.addEventListener('mouseenter', () => isHovered = true);
+        scroller.addEventListener('mouseleave', () => {
+            isHovered = false;
+            isDown = false;
+            scroller.classList.remove('active');
+        });
+        
+        // Touch events for mobile pause
+        scroller.addEventListener('touchstart', () => isHovered = true);
+        scroller.addEventListener('touchend', () => isHovered = false);
+
+        scroller.addEventListener('mousedown', (e) => {
+            isDown = true;
+            isHovered = true;
+            scroller.classList.add('active');
+            scroller.style.scrollSnapType = 'none'; 
+            scroller.style.scrollBehavior = 'auto'; 
+            startX = e.pageX - scroller.offsetLeft;
+            scrollLeftPos = scroller.scrollLeft;
+        });
+        
+        scroller.addEventListener('mouseup', () => {
+            isDown = false;
+            isHovered = false;
+            scroller.classList.remove('active');
+            scroller.style.scrollSnapType = '';
+            scroller.style.scrollBehavior = '';
+        });
+        
+        scroller.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - scroller.offsetLeft;
+            const walk = (x - startX) * 2; // Scroll fast factor
+            scroller.scrollLeft = scrollLeft - walk;
+        });
+
+        // Prevent native image dragging so grab-to-scroll works perfectly
+        const scrollerImages = scroller.querySelectorAll('img');
+        scrollerImages.forEach(img => {
+            img.addEventListener('dragstart', (e) => e.preventDefault());
+        });
+
+        // Reviews Drag Scroll Logic
+        const revScroller = document.querySelector('.reviews-scroller');
+        let revIsDown = false;
+        let revStartX;
+        let revScrollLeftPos;
+
+        revScroller.style.cursor = 'grab';
+
+        revScroller.addEventListener('mousedown', (e) => {
+            revIsDown = true;
+            revScroller.style.cursor = 'grabbing';
+            revScroller.style.scrollSnapType = 'none'; 
+            revScroller.style.scrollBehavior = 'auto'; 
+            revStartX = e.pageX - revScroller.offsetLeft;
+            revScrollLeftPos = revScroller.scrollLeft;
+        });
+        
+        revScroller.addEventListener('mouseleave', () => {
+            revIsDown = false;
+            revScroller.style.cursor = 'grab';
+            revScroller.style.scrollSnapType = '';
+            revScroller.style.scrollBehavior = '';
+        });
+        
+        revScroller.addEventListener('mouseup', () => {
+            revIsDown = false;
+            revScroller.style.cursor = 'grab';
+            revScroller.style.scrollSnapType = '';
+            revScroller.style.scrollBehavior = '';
+        });
+        
+        revScroller.addEventListener('mousemove', (e) => {
+            if (!revIsDown) return;
+            e.preventDefault();
+            const x = e.pageX - revScroller.offsetLeft;
+            const walk = (x - revStartX) * 1.5; // Scroll speed factor
+            revScroller.scrollLeft = revScrollLeftPos - walk;
+        });
+
+        // Prevent native image dragging in reviews
+        const revImages = revScroller.querySelectorAll('img');
+        revImages.forEach(img => {
+            img.addEventListener('dragstart', (e) => e.preventDefault());
+        });
+    </script>
+</body>
+</html>
